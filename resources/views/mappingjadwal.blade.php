@@ -90,17 +90,20 @@
                                         <td>08.00 - 08.40</td>
                                         <td>
                                             <select name="senin-7-3" id="" class="form-control">
+                                                <option value="">--</option>
                                                 <option value="">G.7</option>
                                                 <option value="">C.9</option>
                                                 <option value="">H.4</option>
                                             </select>
                                         </td>
                                         <td><select name="senin-7-3" id="" class="form-control">
+                                                <option value="">--</option>
                                                 <option value="">G.7</option>
                                                 <option value="">C.9</option>
                                                 <option value="">H.4</option>
                                             </select></td>
                                         <td><select name="senin-7-3" id="" class="form-control">
+                                                <option value="">--</option>
                                                 <option value="">G.7</option>
                                                 <option value="">C.9</option>
                                                 <option value="">H.4</option>
