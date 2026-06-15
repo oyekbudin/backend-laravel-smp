@@ -222,41 +222,32 @@
 
                             <div class="card-body">
 
-                                <div class="card shadow-sm border-0">
+                                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
 
-                                    <div class="card-body">
+                                    <!-- MAPEL -->
+                                    <div class="fw-bold fs-6">
+                                        1. PAI
+                                    </div>
 
-                                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                                    <!-- KELAS 7 -->
+                                    <div class="text-center">
+                                        <div class="fw-semibold">Kelas 7</div>
+                                        <span class="badge bg-primary">A.1</span> x3
+                                    </div>
 
-                                            <!-- MAPEL -->
-                                            <div class="fw-bold fs-6">
-                                                1. PAI
-                                            </div>
+                                    <!-- KELAS 8 -->
+                                    <div class="text-center">
+                                        <div class="fw-semibold">Kelas 8</div>
+                                        <span class="badge bg-success">A.1</span> x3
+                                    </div>
 
-                                            <!-- KELAS 7 -->
-                                            <div class="text-center">
-                                                <div class="fw-semibold">Kelas 7</div>
-                                                <span class="badge bg-primary">A.1 x3</span>
-                                            </div>
-
-                                            <!-- KELAS 8 -->
-                                            <div class="text-center">
-                                                <div class="fw-semibold">Kelas 8</div>
-                                                <span class="badge bg-success">A.1 x3</span>
-                                            </div>
-
-                                            <!-- KELAS 9 -->
-                                            <div class="text-center">
-                                                <div class="fw-semibold">Kelas 9</div>
-                                                <span class="badge bg-warning text-dark">I.1 x3</span>
-                                            </div>
-
-                                        </div>
-
+                                    <!-- KELAS 9 -->
+                                    <div class="text-center">
+                                        <div class="fw-semibold">Kelas 9</div>
+                                        <span class="badge bg-warning text-dark">I.1</span> x3
                                     </div>
 
                                 </div>
-                                <!-- -->
 
                             </div>
 
