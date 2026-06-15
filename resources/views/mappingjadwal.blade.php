@@ -89,28 +89,22 @@
                                     <tr>
                                         <td>08.00 - 08.40</td>
                                         <td>
-                                            <div class="custom-select position-relative" style="width:200px;">
-
-                                                <!-- tampilan utama (yang terlihat) -->
-                                                <div id="selected" class="form-control">
-                                                    Pilih Mapel
-                                                </div>
-
-                                                <!-- dropdown -->
-                                                <div id="dropdown"
-                                                    class="border bg-white position-absolute w-100 d-none"
-                                                    style="z-index:999;">
-
-                                                    <div class="p-2 option" data-code="G.7">G.7 Matematika</div>
-                                                    <div class="p-2 option" data-code="C.9">C.9 IPA</div>
-                                                    <div class="p-2 option" data-code="H.4">H.4 Bahasa</div>
-
-                                                </div>
-
-                                            </div>
+                                            <select name="senin-7-3" id="" class="form-control">
+                                                <option value="">G.7</option>
+                                                <option value="">C.9</option>
+                                                <option value="">H.4</option>
+                                            </select>
                                         </td>
-                                        <td>H.4</td>
-                                        <td>J.7</td>
+                                        <td><select name="senin-7-3" id="" class="form-control">
+                                                <option value="">G.7</option>
+                                                <option value="">C.9</option>
+                                                <option value="">H.4</option>
+                                            </select></td>
+                                        <td><select name="senin-7-3" id="" class="form-control">
+                                                <option value="">G.7</option>
+                                                <option value="">C.9</option>
+                                                <option value="">H.4</option>
+                                            </select></td>
                                         <td></td>
                                         <td></td>
                                         <td></td>
@@ -396,37 +390,5 @@
         </div>
     </div>
 </div>
-
-<script>
-    const selected = document.getElementById('selected');
-    const dropdown = document.getElementById('dropdown');
-    const options = document.querySelectorAll('.option');
-
-    // buka/tutup dropdown
-    selected.addEventListener('click', function() {
-        dropdown.classList.toggle('d-none');
-    });
-
-    // pilih item
-    options.forEach(opt => {
-        opt.addEventListener('click', function() {
-
-            let code = this.dataset.code;
-
-            // hanya tampil kode
-            selected.innerText = code;
-
-            // tutup dropdown
-            dropdown.classList.add('d-none');
-        });
-    });
-
-    // klik luar → tutup
-    document.addEventListener('click', function(e) {
-        if (!e.target.closest('.custom-select')) {
-            dropdown.classList.add('d-none');
-        }
-    });
-</script>
 
 @include('footerbar')
