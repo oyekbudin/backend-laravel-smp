@@ -46,6 +46,7 @@
 
                                 <thead class="table-primary">
                                     <tr>
+                                        <th rowspan="2">JP</th>
                                         <th rowspan="2">Waktu</th>
                                         <th colspan="3">Senin</th>
                                         <th colspan="3">Selasa</th>
@@ -66,6 +67,7 @@
 
                                 <tbody>
                                     <tr>
+                                        <td></td>
                                         <td>07.00 - 07.20</td>
                                         <td colspan="3" rowspan="2" class="bg-warning">Upacara</td>
                                         <td></td>
@@ -77,6 +79,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>1</td>
                                         <td>07.20 - 08.00</td>
                                         <td></td>
                                         <td></td>
@@ -87,6 +90,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>2</td>
                                         <td>08.00 - 08.40</td>
                                         <td>
 
@@ -102,6 +106,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>3</td>
                                         <td>08.40 - 09.20</td>
                                         <td>G.7</td>
                                         <td>H.4</td>
@@ -115,6 +120,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>4</td>
                                         <td>09.20 - 10.00</td>
                                         <td>C.9</td>
                                         <td>G.8</td>
@@ -128,6 +134,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td></td>
                                         <td>10.00 - 10.15</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td></td>
@@ -139,6 +146,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>5</td>
                                         <td>10.15 - 10.55</td>
                                         <td>C.9</td>
                                         <td>G.8</td>
@@ -152,6 +160,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>6</td>
                                         <td>10.55 - 11.35</td>
                                         <td>C.9</td>
                                         <td>J.3</td>
@@ -165,6 +174,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>7</td>
                                         <td>11.35 - 12.05</td>
                                         <td>H.4</td>
                                         <td>J.3</td>
@@ -178,6 +188,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td></td>
                                         <td>12.05 - 12.20</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td></td>
@@ -189,6 +200,7 @@
                                     </tr>
 
                                     <tr>
+                                        <td>8</td>
                                         <td>12.20 - 13.00</td>
                                         <td>H.4</td>
                                         <td>J.3</td>
