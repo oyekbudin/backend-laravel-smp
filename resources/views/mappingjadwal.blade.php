@@ -44,7 +44,7 @@
                         <div class="table-responsive mb-4">
                             <table class="table table-bordered table-sm text-center align-middle">
 
-                                <thead class="table-dark">
+                                <thead class="table-primary">
                                     <tr>
                                         <th rowspan="2">Waktu</th>
                                         <th colspan="3">Senin</th>
@@ -208,7 +208,7 @@
                         <div class="table-responsive">
                             <table class="table table-bordered table-sm text-center align-middle">
 
-                                <thead class="table-dark">
+                                <thead class="table-primary">
                                     <tr>
                                         <th rowspan="2">Waktu</th>
                                         <th colspan="3">Kamis</th>
