@@ -89,24 +89,21 @@
                                     <tr>
                                         <td>08.00 - 08.40</td>
                                         <td>
-                                            <select name="senin-7-3" id="" class="form-control">
-                                                <option value="">--</option>
-                                                <option value="">G.7</option>
-                                                <option value="">C.9</option>
-                                                <option value="">H.4</option>
+                                            <select id="mapel" class="form-control">
+                                                <option value="bg-primary text-white">G.7 Matematika</option>
+                                                <option value="bg-success text-white">C.9 IPA</option>
+                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
                                             </select>
                                         </td>
-                                        <td><select name="senin-7-3" id="" class="form-control">
-                                                <option value="">--</option>
-                                                <option value="">G.7</option>
-                                                <option value="">C.9</option>
-                                                <option value="">H.4</option>
+                                        <td><select id="mapel" class="form-control">
+                                                <option value="bg-primary text-white">G.7 Matematika</option>
+                                                <option value="bg-success text-white">C.9 IPA</option>
+                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
                                             </select></td>
-                                        <td><select name="senin-7-3" id="" class="form-control">
-                                                <option value="">--</option>
-                                                <option value="">G.7</option>
-                                                <option value="">C.9</option>
-                                                <option value="">H.4</option>
+                                        <td><select id="mapel" class="form-control">
+                                                <option value="bg-primary text-white">G.7 Matematika</option>
+                                                <option value="bg-success text-white">C.9 IPA</option>
+                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
                                             </select></td>
                                         <td></td>
                                         <td></td>
@@ -393,5 +390,16 @@
         </div>
     </div>
 </div>
+<script>
+    const select = document.getElementById('mapel');
 
+    function updateColor() {
+        select.className = "form-control " + select.value;
+    }
+
+    select.addEventListener('change', updateColor);
+
+    // init pertama
+    updateColor();
+</script>
 @include('footerbar')
