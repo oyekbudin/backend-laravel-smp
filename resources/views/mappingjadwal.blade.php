@@ -89,11 +89,14 @@
                                     <tr>
                                         <td>08.00 - 08.40</td>
                                         <td>
-                                            <select name="senin-7-3" id="" class="form-control">
-                                                <option value="">G.7</option>
-                                                <option value="">C.9</option>
-                                                <option value="">H.4</option>
+                                            <select id="mapel" class="form-control">
+                                                <option value="G.7" data-full="G.7 Matematika">G.7 Matematika
+                                                </option>
+                                                <option value="C.9" data-full="C.9 IPA">C.9 IPA</option>
+                                                <option value="H.4" data-full="H.4 Bahasa">H.4 Bahasa</option>
                                             </select>
+
+                                            <div id="result" class="mt-2 fw-bold"></div>
                                         </td>
                                         <td>H.4</td>
                                         <td>J.7</td>
@@ -382,5 +385,14 @@
         </div>
     </div>
 </div>
+
+<script>
+    document.getElementById('mapel').addEventListener('change', function() {
+
+        let val = this.value; // hanya G.7, C.9
+        document.getElementById('result').innerText = val;
+
+    });
+</script>
 
 @include('footerbar')
