@@ -9,6 +9,7 @@ use App\Models\Beritas;
 use App\Models\Kaldik;
 use App\Models\Plang;
 use App\Models\Guru;
+use App\Models\Mapping_jadwal;
 use App\Models\Jadwal;
 use App\Models\Kelas;
 use App\Models\Pelajaran;
@@ -308,14 +309,14 @@ class KaldikCon extends BaseController
     {
 
 
-        /* $data = ([
+        $data = ([
              'guru' => Guru::all(),
              'jadwal' => Jadwal::all(),
              'kelas' => Kelas::all(),
              'pelajaran' => Pelajaran::all(),
-             'id_guru' => $id,
-         ]);*/
+             'mapping_jadwal' => Mapping_jadwal::all(),
+         ]);
 
-        return view('mappingjadwal');
+        return view('mappingjadwal', compact('data'));
     }
 }
