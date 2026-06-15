@@ -88,7 +88,13 @@
 
                                     <tr>
                                         <td>08.00 - 08.40</td>
-                                        <td>G.7</td>
+                                        <td>
+                                            <select name="senin-7-3" id="" class="form-control">
+                                                <option value="">G.7</option>
+                                                <option value="">C.9</option>
+                                                <option value="">H.4</option>
+                                            </select>
+                                        </td>
                                         <td>H.4</td>
                                         <td>J.7</td>
                                         <td></td>
