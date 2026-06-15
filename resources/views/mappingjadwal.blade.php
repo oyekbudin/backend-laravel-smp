@@ -89,19 +89,7 @@
                                     <tr>
                                         <td>08.00 - 08.40</td>
                                         <td>
-                                            <select id="mapel" class="form-control">
-                                                <option value="1" data-code="G.7" data-color="primary">
-                                                    G.7 Matematika
-                                                </option>
 
-                                                <option value="2" data-code="C.9" data-color="success">
-                                                    C.9 IPA
-                                                </option>
-
-                                                <option value="3" data-code="H.4" data-color="warning">
-                                                    H.4 Bahasa
-                                                </option>
-                                            </select>
                                         </td>
                                         <td></td>
                                         <td></td>
@@ -384,6 +372,77 @@
                     </div>
 
                     <!-- end jadwal -->
+
+                    <!-- start -->
+                    <div class="container">
+
+                        <div class="card shadow-sm border-0">
+
+                            <div class="card-body">
+
+                                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+
+                                    <!-- KIRI: KODE + INFO -->
+                                    <div class="d-flex align-items-center gap-3">
+
+                                        <span class="badge bg-primary fs-6">G.7</span>
+
+                                        <div>
+                                            <div class="fw-bold">Matematika</div>
+                                            <div class="text-muted small">Ining</div>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- KANAN: KELAS -->
+                                    <div class="text-muted small">
+                                        Kelas 7
+                                    </div>
+
+                                    <!-- FORM -->
+                                    <div class="d-flex gap-2">
+
+                                        <div>
+                                            <label class="form-label small mb-1">Hari</label>
+                                            <select class="form-select form-select-sm">
+                                                <option>Senin</option>
+                                                <option>Selasa</option>
+                                            </select>
+                                        </div>
+
+                                        <div>
+                                            <label class="form-label small mb-1">Jam</label>
+                                            <select class="form-select form-select-sm">
+                                                <option>1</option>
+                                                <option>2</option>
+                                                <option>3</option>
+                                            </select>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- BUTTON -->
+                                    <div class="d-flex gap-2">
+
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            Batal
+                                        </button>
+
+                                        <button class="btn btn-primary btn-sm">
+                                            Simpan
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- end -->
 
                 </div>
             </div>
