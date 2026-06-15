@@ -89,14 +89,25 @@
                                     <tr>
                                         <td>08.00 - 08.40</td>
                                         <td>
-                                            <select id="mapel" class="form-control">
-                                                <option value="G.7" data-full="G.7 Matematika">G.7 Matematika
-                                                </option>
-                                                <option value="C.9" data-full="C.9 IPA">C.9 IPA</option>
-                                                <option value="H.4" data-full="H.4 Bahasa">H.4 Bahasa</option>
-                                            </select>
+                                            <div class="custom-select position-relative" style="width:200px;">
 
-                                            <div id="result" class="mt-2 fw-bold"></div>
+                                                <!-- tampilan utama (yang terlihat) -->
+                                                <div id="selected" class="form-control">
+                                                    Pilih Mapel
+                                                </div>
+
+                                                <!-- dropdown -->
+                                                <div id="dropdown"
+                                                    class="border bg-white position-absolute w-100 d-none"
+                                                    style="z-index:999;">
+
+                                                    <div class="p-2 option" data-code="G.7">G.7 Matematika</div>
+                                                    <div class="p-2 option" data-code="C.9">C.9 IPA</div>
+                                                    <div class="p-2 option" data-code="H.4">H.4 Bahasa</div>
+
+                                                </div>
+
+                                            </div>
                                         </td>
                                         <td>H.4</td>
                                         <td>J.7</td>
@@ -387,11 +398,34 @@
 </div>
 
 <script>
-    document.getElementById('mapel').addEventListener('change', function() {
+    const selected = document.getElementById('selected');
+    const dropdown = document.getElementById('dropdown');
+    const options = document.querySelectorAll('.option');
 
-        let val = this.value; // hanya G.7, C.9
-        document.getElementById('result').innerText = val;
+    // buka/tutup dropdown
+    selected.addEventListener('click', function() {
+        dropdown.classList.toggle('d-none');
+    });
 
+    // pilih item
+    options.forEach(opt => {
+        opt.addEventListener('click', function() {
+
+            let code = this.dataset.code;
+
+            // hanya tampil kode
+            selected.innerText = code;
+
+            // tutup dropdown
+            dropdown.classList.add('d-none');
+        });
+    });
+
+    // klik luar → tutup
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.custom-select')) {
+            dropdown.classList.add('d-none');
+        }
     });
 </script>
 
