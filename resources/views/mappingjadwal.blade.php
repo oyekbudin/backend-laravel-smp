@@ -90,21 +90,21 @@
                                         <td>08.00 - 08.40</td>
                                         <td>
                                             <select id="mapel" class="form-control">
-                                                <option value="bg-primary text-white">G.7 Matematika</option>
-                                                <option value="bg-success text-white">C.9 IPA</option>
-                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
+                                                <option value="1" data-code="G.7" data-color="primary">
+                                                    G.7 Matematika
+                                                </option>
+
+                                                <option value="2" data-code="C.9" data-color="success">
+                                                    C.9 IPA
+                                                </option>
+
+                                                <option value="3" data-code="H.4" data-color="warning">
+                                                    H.4 Bahasa
+                                                </option>
                                             </select>
                                         </td>
-                                        <td><select id="mapel" class="form-control">
-                                                <option value="bg-primary text-white">G.7 Matematika</option>
-                                                <option value="bg-success text-white">C.9 IPA</option>
-                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
-                                            </select></td>
-                                        <td><select id="mapel" class="form-control">
-                                                <option value="bg-primary text-white">G.7 Matematika</option>
-                                                <option value="bg-success text-white">C.9 IPA</option>
-                                                <option value="bg-warning text-dark">H.4 Bahasa</option>
-                                            </select></td>
+                                        <td></td>
+                                        <td></td>
                                         <td></td>
                                         <td></td>
                                         <td></td>
@@ -393,13 +393,23 @@
 <script>
     const select = document.getElementById('mapel');
 
-    function updateColor() {
-        select.className = "form-control " + select.value;
+    function updateSelectStyle() {
+        const opt = select.options[select.selectedIndex];
+
+        // ambil data
+        const color = opt.dataset.color;
+        const code = opt.dataset.code;
+
+        // ubah tampilan select
+        select.className = "form-control bg-" + color + " text-white";
+
+        // kalau mau hanya tampil kode di luar select (opsional)
+        console.log("Kode:", code);
     }
 
-    select.addEventListener('change', updateColor);
+    select.addEventListener('change', updateSelectStyle);
 
     // init pertama
-    updateColor();
+    updateSelectStyle();
 </script>
 @include('footerbar')
