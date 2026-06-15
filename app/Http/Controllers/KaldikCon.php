@@ -303,4 +303,19 @@ class KaldikCon extends BaseController
 
         return redirect()->route('jadwal')->with('success', 'Mata Pelajaran berhasil ditambahkan');
     }
+
+    public function mappingjadwal()
+    {
+
+
+        /* $data = ([
+             'guru' => Guru::all(),
+             'jadwal' => Jadwal::all(),
+             'kelas' => Kelas::all(),
+             'pelajaran' => Pelajaran::all(),
+             'id_guru' => $id,
+         ]);*/
+
+        return view('mappingjadwal');
+    }
 }

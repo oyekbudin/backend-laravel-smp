@@ -119,6 +119,8 @@ Route::delete('/pelajaran/{id}', [KaldikCon::class, 'destroypelajaran'])->name('
 Route::get('/tambahmapel', [KaldikCon::class, 'tambahmapel']);
 Route::post('/savemapel', [KaldikCon::class, 'savemapel'])->name('savemapel');
 
+Route::get('/mappingjadwal', [KaldikCon::class, 'mappingjadwal'])->name('mappingjadwal');
+
 });
 
 //frontpage
