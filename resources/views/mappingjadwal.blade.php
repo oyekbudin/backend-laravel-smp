@@ -70,12 +70,9 @@
                                         <td></td>
                                         <td>07.00 - 07.20</td>
                                         <td colspan="3" rowspan="2" class="bg-warning">Upacara</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
+                                        <td colspan="3"  class="bg-warning">Diniyah</td>
+                                        <td colspan="3"  class="bg-warning">Diniyah</td>
+                                        
                                     </tr>
 
                                     <tr>
