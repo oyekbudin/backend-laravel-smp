@@ -220,11 +220,11 @@
 
 
 
-                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 p-3">
 
                             <!-- MAPEL -->
                             <div class="fw-bold fs-6">
-                                1. PAI
+                                1 PAI
                             </div>
 
                             <!-- KELAS 7 -->
