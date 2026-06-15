@@ -137,12 +137,9 @@
                                         <td></td>
                                         <td>10.00 - 10.15</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
+                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
+                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
+                                        
                                     </tr>
 
                                     <tr>
@@ -191,12 +188,9 @@
                                         <td></td>
                                         <td>12.05 - 12.20</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
+                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
+                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
+                                        
                                     </tr>
 
                                     <tr>
@@ -218,168 +212,7 @@
                         </div>
 
 
-                        <!-- TABEL 2 -->
-                        <div class="table-responsive">
-                            <table class="table table-bordered table-sm text-center align-middle">
-
-                                <thead class="table-primary">
-                                    <tr>
-                                        <th rowspan="2">Waktu</th>
-                                        <th colspan="3">Kamis</th>
-                                        <th colspan="3">Jumat</th>
-                                        <th colspan="3">Sabtu</th>
-                                    </tr>
-                                    <tr>
-                                        <th>7</th>
-                                        <th>8</th>
-                                        <th>9</th>
-                                        <th>7</th>
-                                        <th>8</th>
-                                        <th>9</th>
-                                        <th>7</th>
-                                        <th>8</th>
-                                        <th>9</th>
-                                    </tr>
-                                </thead>
-
-                                <tbody>
-                                    <tr>
-                                        <td>07.00 - 07.20</td>
-                                        <td colspan="3" rowspan="2" class="bg-warning">Upacara</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>07.20 - 08.00</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>08.00 - 08.40</td>
-                                        <td>G.7</td>
-                                        <td>H.4</td>
-                                        <td>J.7</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>08.40 - 09.20</td>
-                                        <td>G.7</td>
-                                        <td>H.4</td>
-                                        <td>J.7</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>09.20 - 10.00</td>
-                                        <td>C.9</td>
-                                        <td>G.8</td>
-                                        <td>E.5</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>10.00 - 10.15</td>
-                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>10.15 - 10.55</td>
-                                        <td>C.9</td>
-                                        <td>G.8</td>
-                                        <td>E.5</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>10.55 - 11.35</td>
-                                        <td>C.9</td>
-                                        <td>J.3</td>
-                                        <td>E.5</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>11.35 - 12.05</td>
-                                        <td>H.4</td>
-                                        <td>J.3</td>
-                                        <td>A.12</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>12.05 - 12.20</td>
-                                        <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>12.20 - 13.00</td>
-                                        <td>H.4</td>
-                                        <td>J.3</td>
-                                        <td>A.12</td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                    </tr>
-                                </tbody>
-
-                            </table>
-                        </div>
+                        
 
                     </div>
 
