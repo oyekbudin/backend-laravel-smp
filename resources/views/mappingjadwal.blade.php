@@ -8,7 +8,16 @@
 
 <!-- Pell JS -->
 <script src="https://unpkg.com/pell"></script>
+<style>
+    table {
+        border-collapse: collapse !important;
+    }
 
+    table td,
+    table th {
+        border: 1px solid #dee2e6 !important;
+    }
+</style>
 
 <div class="container-fluid py-4">
     <div class="row">
