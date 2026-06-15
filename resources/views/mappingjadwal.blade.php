@@ -70,9 +70,9 @@
                                         <td></td>
                                         <td>07.00 - 07.20</td>
                                         <td colspan="3" rowspan="2" class="bg-warning">Upacara</td>
-                                        <td colspan="3"  class="bg-warning">Diniyah</td>
-                                        <td colspan="3"  class="bg-warning">Diniyah</td>
-                                        
+                                        <td colspan="3" class="bg-warning">Diniyah</td>
+                                        <td colspan="3" class="bg-warning">Diniyah</td>
+
                                     </tr>
 
                                     <tr>
@@ -136,7 +136,7 @@
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        
+
                                     </tr>
 
                                     <tr>
@@ -187,7 +187,7 @@
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
                                         <td colspan="3" class="bg-secondary text-white">Istirahat</td>
-                                        
+
                                     </tr>
 
                                     <tr>
@@ -209,7 +209,7 @@
                         </div>
 
 
-                        
+
 
                     </div>
 
@@ -222,61 +222,41 @@
 
                             <div class="card-body">
 
-                                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                                <div class="card shadow-sm border-0">
 
-                                    <!-- KIRI: KODE + INFO -->
-                                    <div class="d-flex align-items-center gap-3">
+                                    <div class="card-body">
 
-                                        <span class="badge bg-primary fs-6">G.7</span>
+                                        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
 
-                                        <div>
-                                            <div class="fw-bold">Matematika</div>
-                                            <div class="text-muted small">Ining</div>
+                                            <!-- MAPEL -->
+                                            <div class="fw-bold fs-6">
+                                                1. PAI
+                                            </div>
+
+                                            <!-- KELAS 7 -->
+                                            <div class="text-center">
+                                                <div class="fw-semibold">Kelas 7</div>
+                                                <span class="badge bg-primary">A.1 x3</span>
+                                            </div>
+
+                                            <!-- KELAS 8 -->
+                                            <div class="text-center">
+                                                <div class="fw-semibold">Kelas 8</div>
+                                                <span class="badge bg-success">A.1 x3</span>
+                                            </div>
+
+                                            <!-- KELAS 9 -->
+                                            <div class="text-center">
+                                                <div class="fw-semibold">Kelas 9</div>
+                                                <span class="badge bg-warning text-dark">I.1 x3</span>
+                                            </div>
+
                                         </div>
-
-                                    </div>
-
-                                    <!-- KANAN: KELAS -->
-                                    <div class="text-muted small">
-                                        Kelas 7
-                                    </div>
-
-                                    <!-- FORM -->
-                                    <div class="d-flex gap-2">
-
-                                        <div>
-                                            <label class="form-label small mb-1">Hari</label>
-                                            <select class="form-select form-select-sm">
-                                                <option>Senin</option>
-                                                <option>Selasa</option>
-                                            </select>
-                                        </div>
-
-                                        <div>
-                                            <label class="form-label small mb-1">Jam</label>
-                                            <select class="form-select form-select-sm">
-                                                <option>1</option>
-                                                <option>2</option>
-                                                <option>3</option>
-                                            </select>
-                                        </div>
-
-                                    </div>
-
-                                    <!-- BUTTON -->
-                                    <div class="d-flex gap-2">
-
-                                        <button class="btn btn-outline-secondary btn-sm">
-                                            Batal
-                                        </button>
-
-                                        <button class="btn btn-primary btn-sm">
-                                            Simpan
-                                        </button>
 
                                     </div>
 
                                 </div>
+                                <!-- -->
 
                             </div>
 
