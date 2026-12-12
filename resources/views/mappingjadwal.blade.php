@@ -78,6 +78,7 @@
                                     <tr>
                                         <td>1</td>
                                         <td>07.20 - 08.00</td>
+
                                         <td></td>
                                         <td></td>
                                         <td></td>
@@ -90,16 +91,21 @@
                                         <td>2</td>
                                         <td>08.00 - 08.40</td>
                                         <td>
-
+                                            jam_ke 2
+                                            kelas 7
+                                            hari senin
                                         </td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
-                                        <td></td>
+                                        <td>
+                                            jam_ke 2
+                                            kelas 8
+                                            hari senin
+                                        </td>
+                                        <td>
+                                            jam_ke 2
+                                            kelas 9
+                                            hari senin
+                                        </td>
+                                        
                                     </tr>
 
                                     <tr>
