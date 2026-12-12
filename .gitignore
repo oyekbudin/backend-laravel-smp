@@ -16,3 +16,8 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/public/uploads/
+*.sql
+*.py
+/public/.well-known/
+public/error_log
